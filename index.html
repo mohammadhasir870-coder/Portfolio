@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Potfolio</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #0b1222;
+            box-sizing: border-box;
+            margin: 0;
+            min-width: 150vh;
+        }
+        header {
+            background-color: #0b1222;
+            white-space:nowrap;
+            display: flex;
+            padding: 10px 20px;
+            justify-content:space-between;
+            border-bottom: solid #233151 1px;
+            h1 {
+                font-size: 20px;
+                color: #0c8bc5;
+            }
+            button {
+                border-radius: 5px;
+                background-color: #2c3959;
+                border: none;
+                color: white;
+                padding: 0 3%;
+            }
+        }
+         nav {
+            a {
+                text-decoration: none;
+                padding: 15px;
+                font-size: 15px;
+                color: white;
+            }
+            }
+            #intro {
+                background-color: #0b1222;
+                display: flex;
+                margin: 3% 3% 0 3%;
+                box-sizing: border-box;
+                justify-content:space-between;
+                .box1 {
+                    margin: 30px;
+                    #i {
+                        font-size: 10px;
+                         color:  #0c8bc5;
+                         border: #0c8bc5 solid 2px;
+                         width: 150px;
+                         padding: 5px;
+                         background-color: #233151;
+                         border-radius: 10px;
+                         margin-bottom: 15px;
+                    } 
+                    #w {
+                        color: white;
+                        font-size: 30px;
+                    } 
+                    #b {
+                        font-size: 25px;
+                        color: #0c8bc5;
+                    }
+                   #s {
+                    color: white;
+                    font-size: 15px;
+                   }
+                   .View {
+                    padding:5px 10px;
+                    margin: 10px 0;
+                    border-radius: 5px;
+                    border: none;
+                    background-color: #0c8bc5;
+                    a {
+                        font-size: 10px;
+                        text-decoration: none;
+                        color:#212f4f;
+                        
+                    }
+                   }
+                   .call {
+                    padding:5px 20px;
+                    margin: 10px 0;
+                    border-radius: 5px;
+                    border: none;
+                    background-color: #2c3959;
+                    a {
+                        font-size: 10px;
+                        text-decoration: none;
+                        color: white;
+                    }
+                   }
+                }
+                img {
+                    height: 250px;
+                    width: 200px;
+                    border-radius: 10px;
+                }
+
+            }
+             #About {
+                                    margin: 0;
+                                    padding: 0 3%;
+                                    box-sizing: border-box;
+                                    h1 {
+                                        font-size: 20px;
+                                        color: white;
+                                    }
+                                    #p {
+                                        margin: 0 2%;
+                                        font-size: 15px;
+                                        color: white;
+                                    }
+                                }
+                                .about {
+                                    margin: 3% 0;
+                                    background: #1a2847;
+                                    border: #4a5c86 solid 3px;
+                                    border-radius: 10px;
+                                    width: 60%;
+                                    padding: 3%;
+                                    h2 {
+                                        color: white;
+                                        margin-bottom: 1%;
+                                    }
+                                    p {
+                                        color: white;
+                                    }
+                                }
+                                .tex {
+                                    display: flex;
+                                }
+                                .leftimg {
+                                    width: 45%;
+                                    margin: 0;
+                                    margin-left: 10%
+                                }
+                                .core {
+                                    h3 {
+                                        color: white;
+                                         text-align: center;
+                                    }
+                                    p {
+                                        color: white;
+                                        font-size: 15px;
+                                        text-align: center;
+                                    }
+                                    img {
+                                        height: 100px;
+                                        border: #0c8bc5 3px solid;
+                                        border-radius: 50%;
+                                        margin-left: 35%;
+                                    }
+                                }
+                                .rocket {
+                                    background: #233151;
+                                    border: #4a5c86 solid 3px;
+                                    border-radius: 5px;
+                                    padding: 2%;
+                                     p {
+                                        color: white;
+                                        margin: 1% 2%;
+                                        font-size: 10px;
+                                        text-align: center;
+                                    }
+                                   .img {
+                                     display: flex;
+                                    img {
+                                        height: 20px;
+                                    }
+                                    h2 {
+                                        font-size: 15px;
+                                        color: white;
+                                        margin: 1%;
+                                    }
+                                   }
+                                }
+                                .web {
+                                    display: flex;
+                                    margin:  2% 10%;
+                                }
+                                #five{
+                                    width: 40%;
+                                    margin: 4%;
+                                    padding: 2%;
+                                    background: #233151;
+                                    border: 2px solid #4a5c86;
+                                    border-radius: 3px;
+                                    h5 {
+                                        color: white;
+                                        text-align: center;
+                                    }
+                                    p {
+                                        color: white;
+                                    }
+                                }
+                                .ready {
+                        padding: 1%;
+                        margin-top: 1%;
+                        border-left: #0c8bc5 3px solid;
+                    }
+                    .button {
+                        margin: 0 25%;
+                        button {
+                            padding: 2% 3%;
+                            background: #0c8bc5;
+                            border: none;
+                            border-radius: 5px;
+                            a {
+                                color: white;
+                                text-decoration: none;
+                            }
+                        }
+                    }           
+            #Projects {
+                margin:0;
+                padding: 0 3%;
+                white-space:nowrap;
+                box-sizing: border-box;
+                .dot {
+                    font-size: 20px;
+                    color:white;
+                }
+                #r {
+                    margin: 0 2%;
+                    font-size: 15PX;
+                    color:white;
+                }
+                .all {
+                white-space:nowrap;
+                box-sizing: border-box;
+                display: flex;
+                margin:0;
+                border-radius: 10px;
+                justify-content:space-between;
+                }
+                 img {
+                        border-top-left-radius: 10px;
+                        border-top-right-radius: 10px;
+                        margin: 10px 0 0 20px;
+                        width: 250px;
+                        height: 150px;
+                        
+                    }
+            }
+            #box1 {
+                box-sizing: border-box;
+                border-radius: 10px;
+                 background-color: #303f61;
+                 border: #2c3959 solid 3px;
+                 margin: 2% 0;
+                width: 300px;
+            }
+                #text {
+                    background-color: #0b1222;
+                    border-bottom-left-radius: 10px;
+                    border-bottom-right-radius: 10px;
+                    padding: 5px 30px;
+                    #e {
+                        font-size: 20px;
+                        color:white;
+                    }
+                    #f {
+                         font-size: 10px;
+                        color:white;
+                    }
+                    #h {
+                        font-size: 15px;
+                        color:white;
+                    }
+                    a {
+                        text-decoration: none;
+                        font-size: 10px;
+                        color:#0c8bc5;
+                    }
+                }
+                #Skills {
+                white-space:nowrap;
+                box-sizing: border-box;
+                margin:0 3%;
+
+                justify-content:space-between;
+                #core {
+                    margin: 0;
+                            font-size: 20px;
+                            color:white;
+                        }
+                #tool {
+                    margin: 0 2%;
+                    font-size: 15PX;
+                    color:white;
+                }
+                    .skill1 {
+                        display: grid;
+                        margin: 2% 0;
+                        #html {
+                            grid-column: 1;
+                            grid-row: 1;
+                        }
+                         #css {
+                            grid-column: 2;
+                            grid-row: 2;
+                        }
+                         #js {
+                            grid-column: 3;
+                            grid-row: 1;
+                        }
+                         #design {
+                            grid-column: 4;
+                            grid-row: 1;
+                        }
+                         #github {
+                            grid-column: 1;
+                            grid-row: 2;
+                        }
+                         #Django {
+                            grid-column: 2;
+                            grid-row: 2;
+                        }
+                         #accessibility {
+                            grid-column: 3;
+                            grid-row: 2;
+                        }
+                         #Tailwindssss {
+                            grid-column: 4;
+                            grid-row: 2;
+                        }
+                        #java {
+                            grid-column: 2;
+                            grid-row: 3;
+                        }
+                        #python {
+                            grid-column: 3;
+                            grid-row: 3;
+                        }
+                        .box {
+                        border-radius: 5px;
+                        padding: 10px;
+                        display: flex;
+                        background: #233151;
+                        border: 3px #212f4f solid;
+                        margin: 5px;
+                        img {
+                            height: 30px;
+                            width: 30px;
+                            margin: 0 10px;
+                        }
+                        h1 {
+                            font-size: 15px;
+                            color: white;
+                        }
+                        p {
+                            font-size: 10px;
+                            color: white;
+                        }
+                    }
+                    }
+                }
+                    #Contact {
+                            white-space:nowrap;
+                            box-sizing: border-box;
+                            margin: 0 25%;
+                            padding: 15px;
+                            h2 {
+                                color: white;
+                                font-size: 25px;
+                                text-align: center;
+                            }
+                            #in {
+                                margin: 2% 37%;
+                                text-align: center;
+                                padding: 5px;
+                                font-size: 10px;
+                                border-radius: 10px;
+                                width: 25%;
+                                color:white;
+                                background:#0c8bc5;
+                            }
+                            #l {
+                                text-align: center;
+                                color:white;
+                                font-size: 10px;
+                            }
+                            h3 {
+                                color: white;
+                                font-size: 15px;
+                                margin: 0 10px;
+                            }
+                            #logo {
+                                margin: 30%;
+                                img {
+                                    height: 20px;
+                                    margin: 0 10px;
+                                }
+                            }
+                            .social {
+                            white-space:nowrap;
+                            box-sizing: border-box;
+                            padding: 10px 5px;
+
+                            }
+                            #phone {
+
+                                display: flex;
+                                margin: 10px;
+                                p {
+                                    color: white;
+                                    font-size: 10px;
+                                }
+                                img {
+                                    margin-right: 10px;
+                                    height:20px;
+                                }
+                            }
+                        }
+                         form {
+                             margin: 10px;
+                                padding: 10px;
+                                border-radius: 5px;
+                                background: #233151;
+                                color: white;
+                                input {
+                                    box-sizing: border-box;
+                                    margin:5px 5%;
+                                    background-color: #212f4f;
+                                    border: #4a5c86 solid 3px;
+                                    border-radius: 5px;
+                                    color: white;
+                                    width: 90%;
+                                    padding: 5px;
+                                }
+                                textarea {
+                                    box-sizing: border-box;
+                                    margin:5px 5%;
+                                    background-color: #212f4f;
+                                    border: #4a5c86 solid 3px;
+                                    border-radius: 5px;
+                                    color: white;
+                                    width: 90%;
+                                    padding: 5px;
+                                }
+                                button {
+                                    box-sizing: border-box;
+                                    margin:5px 5%;
+                                    background-color:#0c8bc5;
+                                    border:none;
+                                    border-radius: 5px;
+                                    color: white;
+                                    width: 90%;
+                                    padding: 5px;
+                                    img {
+                                        height: 10px;
+                                        margin: 0 5px;
+                                    }
+                                }
+                            }
+                            .left {
+                                display: flex;
+                                .Years {
+                                    background: #1a2847;
+                                    margin: 10px;
+                                    padding: 10px;
+                                    width: 50%;
+                                    border: #4a5c86 solid 3px;
+                                    border-radius: 5px;
+                                    h1 {
+                                        color: white;
+                                        font-size: 15px;
+                                    }
+                                    p {
+                                         color: white;
+                                        font-size: 10px;
+                                    }
+                                }
+                            }
+                            #footer {
+                                display: flex;
+                                box-sizing: border-box;
+                                img {
+                                    margin: 5px;
+                                    height: 15px;
+                                }
+                            }
+                            footer {
+                                background-color: #0b1222;
+                                    display: flex;
+                                    padding: 5px 20px;
+                                    border-top: #303f61 solid 2px;
+                                box-sizing: border-box;
+                                justify-content:space-between;
+                                h1 {
+                                    font-size: 15px;
+                                    color:#0c8bc5;
+                                }
+                                a {
+                                    font-size: 10px;
+                                }
+                                }
+                                #Qualification {
+                                    padding: 20px;
+                                    h1 {
+                                        margin: 0;
+                                        font-size: 20px;
+                                        color:white;
+                                    }
+                                    #p {
+                                        margin: 0 2%;
+                                        font-size: 15px;
+                                        color:white;
+                                    }
+                                }
+                                .Education {
+                                    display: flex;
+                                    padding: 5px 2%;
+                                box-sizing: border-box;
+                                justify-content:space-between;
+                                }
+                                .matrix {
+                                    margin: 10px 0;
+                                    background-color:#1a2847;
+                                    padding:10px;
+                                    width: 45%;
+                                    border: #4a5c86 solid 3px;
+                                    box-sizing: border-box;
+                                    border-radius: 10px;
+                                    h2 {
+                                        color:#0c8bc5;
+                                        font-size: 15px;
+                                        margin-bottom: 10px;
+                                    }
+                                    p {
+                                         color:white;
+                                        font-size: 15px;
+                                    }
+
+                                }
+                                #intership {
+                                    padding: 5px 2%;
+                                    box-sizing: border-box;
+                                    h1 {
+                                        font-size: 20px;
+                                        color: white;
+                                    }
+                                    #my {
+                                        margin: 0 2%;
+                                        font-size: 15px;
+                                        color:white;
+                                    } 
+                                }
+                                .detail {
+                                     margin: 10px 2%;
+                                    background-color:#1a2847;
+                                    padding:10px;
+                                    width: 45%;
+                                    border: #4a5c86 solid 3px;
+                                    box-sizing: border-box;
+                                    border-radius: 10px;
+                                    #in {
+                                        color: #0c8bc5;
+                                        font-size: 13px;
+                                    }
+                                    h3 {
+                                        margin-bottom: 1%;
+                                        font-size: 15px;
+                                        color: white;
+                                    }
+                                }
+                                #Company {
+                                    display: flex;
+                                    h4 {
+                                        padding-right: 1%;
+                                        margin-bottom: 1%;
+                                        font-size: 15px;
+                                        color: white;
+                                    }
+                                    p {
+                                        color: white;
+                                        font-size: 12px;
+                                    }
+                                }
+                                #detailall {
+                                    display: flex;
+                                    padding: 0 3%;
+                                }
+                               @media (max-width:430px) {
+                                    a {
+                                        color: white !important;
+                                        text-decoration: none !important;
+                                    }
+                                h1 {
+                                        color: white;
+                                    }
+                               }
+                               input {
+                                background-color: ;
+                               }
+    </style>
+</head>
+<body>
+    <header>
+         <h1>PORTFOLIO</h1>
+         <nav>
+            <a href="#About">About</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Qualification">Qualification</a>
+            <a href="#intership">Intership</a>
+            <a href="#Contact">Contact</a>
+         </nav>
+         <button onclick="window.print()">Print</button>
+    </header>
+    <section id="intro">
+       <span class="box1">
+         <p id="i">HI,I'AM A WEB DEVELOPER</p>
+        <h1 id="w">WEB DEVELOPER</h1>
+        <h1 id="b">Building Fast,Clean & <br> Responsive Websites</h1>
+        <p id="s">Specializing in semantic HTML5, modern CSS3, interactive JavaScript, and<br> mobile-first responsive design to build high-performance web experiences.</p>
+        <button class="View"><a href="#Projects">View Projects</a></button>
+        <button class="call"><a href="#Contact">Contact</a></button>
+       </span>
+       <span>
+        <img src="my profile-Picsart-BackgroundRemover.jpeg" alt="my image" >
+       </span>
+    </section>
+    <section id="About">
+       <h1>● About Me</h1>
+        <p id="p">Passionate About Code & User Experience.</p>
+        <div class="tex">
+            <div class="about">
+            <h2>Hello</h2>
+            <p>I am Mohammad Hasir,a Passionate Frontend Web Developer currently pursuing a Diploma in Computer Science &
+                Engineering from Netaji Subhash University. I Speclaize in building fast, claen, and responsive
+                website using HTML,CSS,HTML-CSS3-Javascript, and React.js.</p>
+                <div class="ready">
+                    <p>"Ready for new Opportunities: Passionate about solving real-world problem through claen code, continuous learning, and collaborate teamwork,"</p>
+                </div>
+        </div> 
+        <div class="leftimg">
+            <div class="core">
+                <img src="my ai img.jpeg"alt="ai">
+                <h3>Mohammad Hasir</h3>
+                <p>FULL STACK DEVELOPER</p>
+            </div>
+            <div class="rocket">
+                <span class="img">
+                    <img src="rocket.png" alt="rocket">
+                <h2>Aspering FULL- STACK & AI DEVELOPER</h2>
+                </span>
+                <p>Building Scalale Web & Apps & Smart Solution</p>
+            </div>
+            <div class="web">
+                <div id="five">
+                    <h5>5+</h5>
+                <p>Web Projects</p>
+                </div>
+                <div id="five">
+                    <h5>100%</h5>
+                    <p>Responsive UI</p>
+                </div>
+            </div>
+            <div class="button">
+                <button><a href="#Projects"> View Projects</a></button>
+                <button><a href="#Contact">Hire Me</a></button>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section id="Projects">
+        <h1 class="dot">● FEATURED WEB PROJECTS</h1>
+        <p id="r">Recent Client Work & Live Builds</p>
+      <div class="all">
+        <div id="box1">
+                <div class="img">
+                    <img src="nest & Nook.jpeg" alt="doctor">
+                </div>
+                <div id="text">
+                    <h2 id="e">NEST & NOOK</h2>
+                    <p id="f">Home Decor & Interior Design  <br>Websites</p>
+                    <p id="h">HTML-CSS3</p>
+                    <a href="#nest.html">View Projects→</a>
+                </div>
+        </div>
+        <div id="box1">
+                <div class="img">
+                    <img src="becon img.jpeg" alt="becon">
+                </div>
+                <div id="text">
+                    <h2 id="e">Becon Technology Hub</h2>
+                    <p id="f">Education & Technologies Training <br> Websites</p>
+                    <p id="h">HTML-CSS3</p>
+                    <a href="#about.html">View Projects→</a>
+                </div>
+        </div>
+        <div id="box1">
+                <div class="img">
+                    <img src="doctor.jpeg" alt="shoping">
+                </div>
+                <div id="text">
+                    <h2 id="e">Cardio Care</h2>
+                    <p id="f">Professional heart care services with expert <br> consultation and patient-friendly support.</p>
+                    <p id="h">HTML-CSS3-Javascript</p>
+                    <a href="#CardioCare.html">View Projects→</a>
+                </div>
+        </div>
+      </div>
+    </section>
+    <section id="Skills">
+        <h2 id="core">● CORE WEB SKILS</h2>
+        <p id="tool">Technologies, Tools & Frameworks</p>
+        <div class="skill1">
+            <div id="html" class="box">
+                <img src="html.png" alt="html logo">
+                <div>
+                <h1>HTML5</h1>
+                <p>Semmantic markup & SEO</p>
+                </div>
+            </div>
+            <div id="css" class="box">
+                <img src="css-3.png" alt="css logo">
+                <div>
+                <h1>CSS3</h1>
+                <p>Modern layouts & animations</p>
+                </div>
+            </div>
+
+            <div id="js" class="box">
+                <img src="js.png" alt="js logo">
+                <div>
+                <h1>JavaScript</h1>
+                <p>interactive DOM & ES6+</p>
+                </div>
+            </div>
+
+            <div id="design" class="box">
+                <img src="responsive.png" alt="design logo">
+                <div>
+                <h1>Responsive Design</h1>
+                <p>Mobile-Piel Layouts</p>
+                </div>
+            </div>
+                <div id="github" class="box">
+                <img src="github.png" alt="github logo">
+                <div>
+                <h1>Git & gitHub</h1>
+                <p>WGXG & inclosive Stendards</p>
+                </div>
+            </div>
+
+            <div id="#Django" class="box">
+                <img src="dj.jpeg" alt="React.js logo">
+                <div>
+                <h1>Django</h1>
+                <p>Powerful Phython Web Framework</p>
+                </div>
+            </div>
+
+            <div id="accessibility" class="box">
+                <img src="bootstrap.png" alt="bootstrap logo">
+                <div>
+                <h1>Bootstrap</h1>
+                <p>Responsive Design & UI Components</p>
+                </div>
+            </div>
+            <div id="Tailwind" class="box">
+                <img src="water.png" alt="Tailwind logo">
+                <div>
+                <h1>Tailwind CSS</h1>
+                <p>Ulility-First rapid Styling</p>
+                </div>
+            </div>
+             <div id="java" class="box">
+                <img src="java.png" alt="java logo">
+                <div>
+                <h1>Java</h1>
+                <p>BUild & Code Like a Pro</p>
+                </div>
+            </div>
+             <div id="python" class="box">
+                <img src="python.png" alt="python logo">
+                <div>
+                <h1>Python</h1>
+                <p>Learn Phython From Scratch</p>
+                </div>
+            </div>
+            </div>
+    </section>
+    <section id="Qualification">
+        <h1>● QUALIFICATION</h1>
+        <p id="p">Education & Acadmic Background</p>
+        <div class="Education">
+            <div class="matrix">
+            <h2>10th(2024)</h2>
+            <p>I completed my 10th class in 2024 from Hanfia High School, 
+                Jawahar Nagar. During my school education.</p>
+        </div>
+
+        <div class="matrix">
+            <h2>Diploma in Computer Science Engineering. (2024-2027)</h2>
+            <p>Currently, I am pursuing a Diploma in Computer Science from 
+                Netaji Subhash University (2024–2027)</p>
+        </div>
+        </div>
+    </section>
+    <section id="intership">
+        <h1>● Intership</h1>
+        <p id="my"> My Intershp Experience</p>
+       <div id="detailall">
+        <div class="detail">
+         <h3> FR0NTEND DEVELOPMENT INTERN</h3>
+
+         <span id="Company"><h4>Company:</h4>
+        <p>edigitalIndia</p>
+    </span>
+    <span id="Company"><h4>Duration:</h4>
+        <p>8 MAY 2026 - 8 JULY 2026</p>
+    </span>
+
+    <span id="Company"><h4>Location:</h4>
+        <p>Sakchi Jsamshedpur Jharkhand</p>
+    </span>
+
+    <span id="Company"><h4>Description:</h4>
+        <p> Learning and working on FRONTEND DEVELOPMENT</p>
+    </span>
+       </div>
+
+        <div class="detail">
+         <h3> FULL STACK DEVELOPMENT INTERN</h3>
+
+         <span id="Company"><h4>Company:</h4>
+        <p>Becon Technologies Hub</p>
+    </span>
+    <span id="Company"><h4>Duration:</h4>
+        <p>8 SEPTEMBER 2026 - 8 FEBUARY 2026</p>
+    </span>
+
+    <span id="Company"><h4>Location:</h4>
+        <p>Datkidih Jsamshedpur Jharkhand</p>
+    </span>
+
+    <span id="Company"><h4>Description:</h4>
+        <p> Learning and working on FULL STACK DEVELOPMENT with AI.</p>
+    </span>
+       </div>
+       </div>
+
+    </section>
+    <section id="Contact">
+        <p id="in">GET IN TOUCH</p>
+        <h2>Get In Touch</h2>
+        <p id="l">Let's Collaborate on your next project, or just say hello. <br> I usually respond within 24 hours</p>
+        <div class="experiences">
+            <div class="left">
+                <span class="Years">
+                    <h1>1 Years</h1>
+                    <p>Professional <br>Experience</p>
+                </span>
+                <span class="Years">
+                    <h1>10+</h1>
+                    <P>Projects <br>Built & Deployed</P>
+                </span>
+                <span class="Years">
+                    <h1>99.9%</h1>
+                    <p id="i">performance & SEO <br>Score</p>
+                </span>
+                </div>
+                <form>
+                    <div class="input">
+                    <input type="text" placeholder="Your Name"><br>
+                    <input type="email" placeholder="Email Address"><br>
+                    <textarea>Message</textarea><br>
+                    <button><img src="send.png" alt="send">Send Message</button>
+                </div>
+                </form>
+                <h3>Contact Information</h3>
+                <div class="social">
+                    <span id="phone">
+                        <img src="mail (1).png" alt="mail">
+                        <p>Email: mohammadhasir870@gmail.com</p>
+                    </span>
+                    <span id="phone">
+                        <img src="phone.png" alt="phone">
+                        <p>Phone : 9263212452</p>
+                    </span>
+                    <span id="phone">
+                        <img src="mail (1).png" alt="mail">
+                        <p>MAHATO PARA ROAD MILLAT NAGAR JUGSALAI jamshedpur jharkhand  <br>East Singhbhum :831006</p>
+                    </span>
+                    <span id="logo">
+                        <img src="github.png" alt="github">
+                        <img src="linkedin.png" alt="linkedin">
+                        <img src="telegram.png" alt="telegram">
+                    </span>
+                </div>
+        </div>
+    </section>
+    <footer>
+         <h1>PORTFOLIO</h1>
+         <nav>
+            <a href="#About">About</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Qualification">Qualification</a>
+            <a href="#Contact">Contact</a>
+         </nav>
+         <div id="footer">
+            <img src="github.png" alt="github">
+                        <img src="linkedin.png" alt="linkedin">
+                        <img src="telegram.png" alt="telegram">
+         </div>
+            </footer>
+</body>
+</html>
